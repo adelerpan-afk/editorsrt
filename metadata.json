@@ -1,0 +1,6 @@
+{
+  "name": "SubTabel — Editor Subtitle SRT",
+  "description": "Aplikasi editor file subtitle SRT berbasis tabel dengan fitur unggah, validasi waktu otomatis, cari dan ganti, serta geser waktu massal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
